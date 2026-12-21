@@ -84,7 +84,7 @@
 
 <div>
   <div style="display: flex; align-items: start;">
-    <img src="assets/img/ingenieria.png" alt="Ingeniería" width="32" style="vertical-align:middle"> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0360319914008490">
+    <img src="assets/img/ingenieria.png" alt="Ingeniería" width="32" style="vertical-align:middle"> <a href="https://www.lavoz.com.ar/ciudadanos/hidrogeno-verde-cuanto-puede-producir-argentina-segun-expertos-cordobeses/">
 <strong>11. Capacidades de Argentina para producir hidrógeno renovable.</strong>
     </a>
   </div>
@@ -289,7 +289,7 @@
 
 <div>
   <div style="display: flex; align-items: start;">
-    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://ri.conicet.gov.ar/handle/11336/246078">
+    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://cafedelasciudades.com.ar/articulos/plataformas-digitales-en-la-ciudad/">
 <strong>37. Sobre la sociedad del conocimiento, plataformas digitales y ciudades.</strong>
     </a>
   </div>
@@ -328,7 +328,7 @@
 
 <div>
   <div style="display: flex; align-items: start;">
-    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://www.scielo.org.mx/scielo.php?script=sci_arttext_plus&pid=S2395-91692023000100118&lng=es&tlng=es&nrm=iso">
+    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://latinta.com.ar/2022/12/07/comedores-comunitarios-hambre/">
 <strong>42. Aportes teóricos a partir de estudios situados en la ciudad de Córdoba que posibilitan comprender la problemática del hambre.</strong>
     </a>
   </div>
@@ -438,7 +438,7 @@
 
 <div>
   <div style="display: flex; align-items: start;">
-    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://ri.conicet.gov.ar/bitstream/handle/11336/192674/CONICET_Digital_Nro.4676e5ad-ec7d-4fd2-a4b2-c0da4f80a123_L.pdf?sequence=5&isAllowed=y">
+    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://observatoriomalvinas.legisrn.gov.ar/rosana-guber-no-queremos-saber-que-paso-en-malvinas-porque-es-una-guerra-hipermoralizada/">
 <strong>56. De chicos a veteranos: Nación y memorias de la Guerra de Malvinas.</strong>
     </a>
   </div>
@@ -828,7 +828,7 @@
 
 <div>
   <div style="display: flex; align-items: start;">
-    <img src="assets/img/agrarias.png" alt="Agrarias" width="32" style="vertical-align:middle"> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0048969718326184">
+    <img src="assets/img/agrarias.png" alt="Agrarias" width="32" style="vertical-align:middle"> <a href="https://www.iprofesional.com/negocios/272080-monsanto-y-bayer-hasta-en-la-lluvia-a-niveles-que-rompen-marcas-mundiales-detectan-agrotoxicos-en-precipitaciones-de-argentina">
 <strong>105. Presencia de los herbicidas glifosato y atrazina en lluvias y suelos de áreas agrícolas de la región pampeana en Argentina.</strong>
     </a>
   </div>
@@ -852,7 +852,7 @@
 
 <div>
   <div style="display: flex; align-items: start;">
-    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://ri.conicet.gov.ar/bitstream/handle/11336/259913/CONICET_Digital_Nro.6ac236bc-0df9-4de7-8952-3c9a110cef0a_B.pdf?sequence=2&isAllowed=y">
+    <img src="assets/img/sociales.png" alt="Sociales" width="32" style="vertical-align:middle"> <a href="https://www.upc.edu.ar/proyectos-de-la-universidad-provincial-de-cordoba-fueron-reconocidos-en-la-convocatoria-cordoba-ciencia-productiva/">
 <strong>108. Investigación e intervención sobre experiencias culturales en infancias tempranas.</strong>
     </a>
   </div>
@@ -916,7 +916,7 @@
 
 <div>
   <div style="display: flex; align-items: start;">
-    <img src="assets/img/salud.png" alt="Salud" width="32" style="vertical-align:middle"> <a href="https://pubs.acs.org/doi/10.1021/acs.est.4c02832">
+    <img src="assets/img/salud.png" alt="Salud" width="32" style="vertical-align:middle"> <a href="https://www.infobae.com/america/ciencia-america/2022/02/06/un-nuevo-sistema-permite-calcular-el-riesgo-de-contagio-de-covid-19-en-distintos-ambientes/">
 <strong>116. Desarrollo de modelo de simulación del riesgo de contagio de enfermedades respiratorias en ambientes cerrados.</strong>
     </a>
   </div>
@@ -1099,3 +1099,99 @@
 
 
        
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/ingenieria.png" alt="Ingeniería" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/equipo-del-conicet-desarrolla-un-dispositivo-de-uso-domestico-para-remover-micro-y-nanoplasticos-del-agua">
+<strong>139. Dispositivo de uso doméstico para remover micro y nanoplásticos del agua.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Un equipo del INTEMA (CONICET-UNMdP) liderado por Carla di Luca desarrolla un dispositivo complementario a los filtros de agua de red que combina fotólisis UVC y materiales adsorbentes de bajo costo, obtenidos de residuos industriales, para retener micro y nanoplásticos. El proyecto ganó la Distinción Franco-Argentina en Innovación 2025 y se encuentra en etapa de validación en laboratorio.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/tecnologia.png" alt="Tecnología" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/retinar-la-inteligencia-artificial-desarrollada-por-investigadores-del-conicet-que-busca-prevenir-la-perdida-visual-en-personas-con-diabetes">
+<strong>140. Retinar: plataforma de teleoftalmología con IA para prevenir la pérdida visual en personas con diabetes.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Investigadores del CONICET y la UNCPBA liderados por José Ignacio Orlando desarrollaron una plataforma que evalúa la calidad de retinografías y prioriza casos con riesgo de retinopatía diabética. En 2025 se constituyó como empresa de base tecnológica y ya se implementa en hospitales de Tandil, Florencio Varela y Necochea.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/salud.png" alt="Salud" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/cientificos-del-conicet-lograron-un-avance-promisorio-para-el-tratamiento-de-la-diabetes">
+<strong>141. Avance contra la diabetes: células beta del páncreas pueden volverse resistentes al daño.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Un equipo del IIMT (CONICET-Austral) liderado por Marcelo J. Perone descubrió que dosis muy bajas de una citoquina inflamatoria (IL-1β) activan mecanismos de adaptación que vuelven a las células productoras de insulina más resistentes frente a agresiones posteriores, un hallazgo que abre nuevas vías para el diseño de terapias.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/salud.png" alt="Salud" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/cientificos-del-conicet-estudiaron-una-enzima-que-podria-ser-un-blanco-clave-para-tratar-distintos-tumores-malignos">
+<strong>142. PRGL493: inhibidor desarrollado en Argentina contra tumores agresivos.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Investigadores del INBIOMED (UBA-CONICET) liderados por Ernesto Podestá identificaron la enzima ACSL4 como blanco terapéutico en cáncer de mama triple negativo, próstata resistente a castración, hígado y colon, y desarrollaron el inhibidor PRGL493, que reduce la proliferación tumoral y restaura la sensibilidad a tratamientos convencionales. El trabajo recibió el Premio César Milstein 2025.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/salud.png" alt="Salud" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/especialistas-del-conicet-logran-frenar-un-tipo-de-cancer-cerebral-en-estudios-preclinicos-con-una-novedosa-estrategia-terapeutica">
+<strong>143. Nueva estrategia terapéutica frena el glioblastoma en estudios preclínicos.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Especialistas del CONICET liderados por Marianela Candolfi (INBIOMED) identificaron una estrategia que, en estudios <em>in vitro</em> y preclínicos, frena el desarrollo del glioblastoma —el tumor cerebral primario maligno más común en adultos— y lo vuelve más sensible a la quimioterapia y la radioterapia.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/tecnologia.png" alt="Tecnología" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/cientifica-del-conicet-desarrolla-sistemas-de-inteligencia-artificial-para-monitorear-sonidos-en-tiempo-real">
+<strong>144. Sistema de inteligencia artificial para monitorear y clasificar sonidos en tiempo real.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">En el marco de un convenio entre el CONICET y EMTECH S.A., la investigadora Laila Kazimierski y su equipo desarrollan un dispositivo que capta y clasifica sonidos en simultáneo mediante <em>Machine Learning</em> y puede emitir alarmas o avisos ante situaciones puntuales, con aplicaciones en seguridad, ambiente y producción.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/ingenieria.png" alt="Ingeniería" width="32" style="vertical-align:middle"> <a href="https://intequi-unsl.conicet.gov.ar/investigadores-del-intequi-desarrollan-una-tecnologia-que-optimiza-el-uso-de-biogas">
+<strong>145. Biocarbones a partir de bagazo cervecero para purificar biogás.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Investigadores del INTEQUI (CONICET-UNSL) desarrollan biocarbones activados a partir de residuos de la industria cervecera capaces de capturar H₂S y CO₂, una tecnología que valoriza desechos agroindustriales, reduce emisiones y optimiza el aprovechamiento del biogás como fuente de energía.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/agrarias.png" alt="Agrarias" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/ingenieria-genetica-mejorar-biofertilizantes-para-aumentar-la-productividad-agricola">
+<strong>146. Mejora genética de biofertilizantes para aumentar la productividad de la soja.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Un equipo internacional dirigido por Nicolás Ayub (CONICET) logró mejorar genéticamente un biofertilizante comercial de uso común en la Argentina, con el potencial de incrementar cerca de un 6 % la productividad de la soja.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/salud.png" alt="Salud" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/disenan-una-herramienta-basada-en-ia-para-rehabilitar-pacientes-que-sufrieron-un-acv">
+<strong>147. coAR.BCI: interfaz cerebro-computadora con IA para rehabilitar pacientes que sufrieron un ACV.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Un equipo del IMAL (CONICET-UNL) liderado por Victoria Peterson desarrolla una tecnología que interpreta señales cerebrales mediante electroencefalografía e inteligencia artificial y las traduce en movimientos de un avatar dentro de un videojuego. Un convenio con el Instituto Fleni evalúa su uso en pacientes que atravesaron un accidente cerebrovascular.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/exactas.png" alt="Exactas" width="32" style="vertical-align:middle"> <a href="https://www.conicet.gov.ar/sientan-precedentes-para-el-desarrollo-de-dispositivos-de-almacenamiento-de-memoria-permanente-de-tamano-miniatura-y-menor-consumo-energetico">
+<strong>148. Remolinos eléctricos en un cristal: base para memorias más chicas y eficientes.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Investigadores del IFIR (CONICET-UNR) publicaron en <em>Physical Review Letters</em> —y ocuparon su tapa— una simulación que muestra cómo combinar un material ferroeléctrico con nanocristales de otro material genera texturas de polarización en forma de remolinos, un avance de ciencia básica que podría permitir memorias no volátiles de menor tamaño y consumo.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/exactas.png" alt="Exactas" width="32" style="vertical-align:middle"> <a href="https://unlp.edu.ar/investiga/cienciaenaccion/un-pinguino-de-37-millones-de-anos-fue-descubierto-por-investigadores-de-la-unlp-137685/">
+<strong>149. Describen una nueva especie de pingüino fósil que habitó la Antártida hace unos 37 millones de años.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Un equipo del CONICET y la UNLP identificó a <em>Girotapperdyptes ati</em> a partir de un esqueleto casi completo hallado en la isla Marambio. El pingüino medía unos 1,20 metros, pesaba alrededor de 12 kilos, podía bucear hasta ocho minutos y conservaba gastrolitos —pequeñas piedras que ingería para triturar su alimento—.</p></div><br>
+
+<div>
+  <div style="display: flex; align-items: start;">
+    <img src="assets/img/agrarias.png" alt="Agrarias" width="32" style="vertical-align:middle"> <a href="https://gba.gob.ar/desarrollo_agrario/Noticias/la_chacra_barrow_desarroll%C3%B3_el_1er_triticale_del_mundo_resistente">
+<strong>150. Desarrollan el primer triticale del mundo resistente a herbicidas imidazolinonas.</strong>
+    </a>
+  </div>
+  <p style="margin: 0; margin-left: 40px;">Investigadores del INTA y el CONICET (Chacra Experimental Integrada Barrow) obtuvieron mediante mejoramiento genético tradicional dos líneas de triticale resistentes a herbicidas imidazolinonas, un avance que permitiría sembrar este cereal de invierno en lotes con residuos de herbicidas y ampliar las opciones de rotación.</p></div><br>
+
